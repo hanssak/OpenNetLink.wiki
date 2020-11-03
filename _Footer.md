@@ -1,0 +1,1 @@
+Copyright ⓒ HANSSAK Corp. All rights reserved.
